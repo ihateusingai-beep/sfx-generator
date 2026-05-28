@@ -1,0 +1,19 @@
+{
+  "name": "sfx-generator",
+  "version": "1.0.0",
+  "description": "FFmpeg lavfi + MiniMax mmx hybrid SFX generator for games",
+  "main": "sfx-generator.js",
+  "scripts": {
+    "start": "node sfx-generator.js",
+    "all": "node sfx-generator.js all",
+    "list": "node sfx-generator.js list",
+    "game": "node sfx-generator.js game",
+    "combat": "node sfx-generator.js combat",
+    "arpg": "node sfx-generator.js arpg",
+    "ui": "node sfx-generator.js ui",
+    "ambient": "node sfx-generator.js ambient",
+    "character": "node sfx-generator.js character"
+  },
+  "keywords": ["sfx", "game", "audio", "ffmpeg", "arpg"],
+  "author": "Ken Cheng"
+}

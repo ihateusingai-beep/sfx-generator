@@ -1,0 +1,1306 @@
+{
+  "generated": [
+    {
+      "category": "game",
+      "name": "coin",
+      "file": "game_coin.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_select",
+      "file": "game_menu_select.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_confirm",
+      "file": "game_menu_confirm.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "coin",
+      "file": "game_coin.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_select",
+      "file": "game_menu_select.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_confirm",
+      "file": "game_menu_confirm.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "coin",
+      "file": "game_coin.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_select",
+      "file": "game_menu_select.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_confirm",
+      "file": "game_menu_confirm.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_back",
+      "file": "game_menu_back.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_error",
+      "file": "game_menu_error.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "coin",
+      "file": "game_coin.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_select",
+      "file": "game_menu_select.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_confirm",
+      "file": "game_menu_confirm.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "coin",
+      "file": "game_coin.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_select",
+      "file": "game_menu_select.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_confirm",
+      "file": "game_menu_confirm.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_back",
+      "file": "game_menu_back.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_error",
+      "file": "game_menu_error.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "victory",
+      "file": "game_victory.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "game_over",
+      "file": "game_game_over.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "countdown",
+      "file": "game_countdown.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "level_up",
+      "file": "game_level_up.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "click",
+      "file": "game_click.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "achievement",
+      "file": "game_achievement.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "success",
+      "file": "game_success.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "fail",
+      "file": "game_fail.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "power_up",
+      "file": "game_power_up.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "power_down",
+      "file": "game_power_down.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "shield_block",
+      "file": "combat_shield_block.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "paladin_heal",
+      "file": "arpg_paladin_heal.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "druid_transform",
+      "file": "arpg_druid_transform.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "viking_roar",
+      "file": "arpg_viking_roar.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "boss_roar",
+      "file": "arpg_boss_roar.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "item_pickup",
+      "file": "arpg_item_pickup.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "chest_open",
+      "file": "arpg_chest_open.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "notification",
+      "file": "ui_notification.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "popup_open",
+      "file": "ui_popup_open.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "popup_close",
+      "file": "ui_popup_close.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "tab_switch",
+      "file": "ui_tab_switch.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "toggle_on",
+      "file": "ui_toggle_on.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "toggle_off",
+      "file": "ui_toggle_off.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "slider_tick",
+      "file": "ui_slider_tick.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "keyboard_tick",
+      "file": "ui_keyboard_tick.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "success_chime",
+      "file": "ui_success_chime.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "warning",
+      "file": "ui_warning.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "error_beep",
+      "file": "ui_error_beep.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "cave_drip",
+      "file": "ambient_cave_drip.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "hero_hurt",
+      "file": "character_hero_hurt.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "hero_die",
+      "file": "character_hero_die.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "enemy_hurt",
+      "file": "character_enemy_hurt.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "jump",
+      "file": "character_jump.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "breathe",
+      "file": "character_breathe.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "shield_block",
+      "file": "combat_shield_block.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "sword_slash",
+      "file": "combat_sword_slash.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "sword_hit",
+      "file": "combat_sword_hit.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "punch",
+      "file": "combat_punch.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "kick",
+      "file": "combat_kick.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "arrow_shoot",
+      "file": "combat_arrow_shoot.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "arrow_hit",
+      "file": "combat_arrow_hit.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "fireball",
+      "file": "combat_fireball.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "ice_cast",
+      "file": "combat_ice_cast.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "lightning",
+      "file": "combat_lightning.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "explosion",
+      "file": "combat_explosion.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "shield_block",
+      "file": "combat_shield_block.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "dodge",
+      "file": "combat_dodge.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "critical_hit",
+      "file": "combat_critical_hit.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "wind",
+      "file": "ambient_wind.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "rain",
+      "file": "ambient_rain.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "thunder",
+      "file": "ambient_thunder.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "footstep_grass",
+      "file": "ambient_footstep_grass.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "footstep_stone",
+      "file": "ambient_footstep_stone.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "footstep_wood",
+      "file": "ambient_footstep_wood.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "fire_crackle",
+      "file": "ambient_fire_crackle.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "water_splash",
+      "file": "ambient_water_splash.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "cave_drip",
+      "file": "ambient_cave_drip.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "wind_howl",
+      "file": "ambient_wind_howl.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "hero_hurt",
+      "file": "character_hero_hurt.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "hero_die",
+      "file": "character_hero_die.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "enemy_hurt",
+      "file": "character_enemy_hurt.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "enemy_die",
+      "file": "character_enemy_die.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "jump",
+      "file": "character_jump.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "land",
+      "file": "character_land.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "breathe",
+      "file": "character_breathe.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "shout",
+      "file": "character_shout.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "whisper",
+      "file": "character_whisper.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "warrior_cleave",
+      "file": "arpg_warrior_cleave.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "mage_fireball",
+      "file": "arpg_mage_fireball.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "ranger_shot",
+      "file": "arpg_ranger_shot.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "paladin_heal",
+      "file": "arpg_paladin_heal.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "paladin_holy",
+      "file": "arpg_paladin_holy.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "rogue_stab",
+      "file": "arpg_rogue_stab.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "rogue_poison",
+      "file": "arpg_rogue_poison.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "druid_transform",
+      "file": "arpg_druid_transform.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "druid_nature",
+      "file": "arpg_druid_nature.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "viking_charge",
+      "file": "arpg_viking_charge.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "viking_roar",
+      "file": "arpg_viking_roar.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "necromancer_summon",
+      "file": "arpg_necromancer_summon.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "necromancer_curse",
+      "file": "arpg_necromancer_curse.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "assassin_backstab",
+      "file": "arpg_assassin_backstab.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "boss_roar",
+      "file": "arpg_boss_roar.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "boss_death",
+      "file": "arpg_boss_death.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "item_pickup",
+      "file": "arpg_item_pickup.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "chest_open",
+      "file": "arpg_chest_open.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "door_open",
+      "file": "arpg_door_open.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "door_close",
+      "file": "arpg_door_close.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "coin",
+      "file": "game_coin.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_select",
+      "file": "game_menu_select.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_confirm",
+      "file": "game_menu_confirm.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_back",
+      "file": "game_menu_back.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "menu_error",
+      "file": "game_menu_error.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "victory",
+      "file": "game_victory.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "game_over",
+      "file": "game_game_over.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "countdown",
+      "file": "game_countdown.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "level_up",
+      "file": "game_level_up.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "click",
+      "file": "game_click.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "achievement",
+      "file": "game_achievement.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "success",
+      "file": "game_success.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "fail",
+      "file": "game_fail.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "power_up",
+      "file": "game_power_up.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "game",
+      "name": "power_down",
+      "file": "game_power_down.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "sword_slash",
+      "file": "combat_sword_slash.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "sword_hit",
+      "file": "combat_sword_hit.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "punch",
+      "file": "combat_punch.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "kick",
+      "file": "combat_kick.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "arrow_shoot",
+      "file": "combat_arrow_shoot.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "arrow_hit",
+      "file": "combat_arrow_hit.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "fireball",
+      "file": "combat_fireball.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "ice_cast",
+      "file": "combat_ice_cast.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "lightning",
+      "file": "combat_lightning.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "explosion",
+      "file": "combat_explosion.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "shield_block",
+      "file": "combat_shield_block.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "dodge",
+      "file": "combat_dodge.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "combat",
+      "name": "critical_hit",
+      "file": "combat_critical_hit.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "warrior_cleave",
+      "file": "arpg_warrior_cleave.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "mage_fireball",
+      "file": "arpg_mage_fireball.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "ranger_shot",
+      "file": "arpg_ranger_shot.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "paladin_heal",
+      "file": "arpg_paladin_heal.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "paladin_holy",
+      "file": "arpg_paladin_holy.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "rogue_stab",
+      "file": "arpg_rogue_stab.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "rogue_poison",
+      "file": "arpg_rogue_poison.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "druid_transform",
+      "file": "arpg_druid_transform.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "druid_nature",
+      "file": "arpg_druid_nature.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "viking_charge",
+      "file": "arpg_viking_charge.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "viking_roar",
+      "file": "arpg_viking_roar.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "necromancer_summon",
+      "file": "arpg_necromancer_summon.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "necromancer_curse",
+      "file": "arpg_necromancer_curse.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "assassin_backstab",
+      "file": "arpg_assassin_backstab.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "boss_roar",
+      "file": "arpg_boss_roar.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "boss_death",
+      "file": "arpg_boss_death.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "item_pickup",
+      "file": "arpg_item_pickup.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "chest_open",
+      "file": "arpg_chest_open.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "door_open",
+      "file": "arpg_door_open.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "arpg",
+      "name": "door_close",
+      "file": "arpg_door_close.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "notification",
+      "file": "ui_notification.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "popup_open",
+      "file": "ui_popup_open.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "popup_close",
+      "file": "ui_popup_close.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "tab_switch",
+      "file": "ui_tab_switch.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "toggle_on",
+      "file": "ui_toggle_on.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "toggle_off",
+      "file": "ui_toggle_off.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "slider_tick",
+      "file": "ui_slider_tick.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "keyboard_tick",
+      "file": "ui_keyboard_tick.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "success_chime",
+      "file": "ui_success_chime.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "warning",
+      "file": "ui_warning.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ui",
+      "name": "error_beep",
+      "file": "ui_error_beep.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "wind",
+      "file": "ambient_wind.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "rain",
+      "file": "ambient_rain.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "thunder",
+      "file": "ambient_thunder.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "footstep_grass",
+      "file": "ambient_footstep_grass.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "footstep_stone",
+      "file": "ambient_footstep_stone.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "footstep_wood",
+      "file": "ambient_footstep_wood.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "fire_crackle",
+      "file": "ambient_fire_crackle.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "water_splash",
+      "file": "ambient_water_splash.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "cave_drip",
+      "file": "ambient_cave_drip.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "ambient",
+      "name": "wind_howl",
+      "file": "ambient_wind_howl.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "hero_hurt",
+      "file": "character_hero_hurt.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "hero_die",
+      "file": "character_hero_die.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "enemy_hurt",
+      "file": "character_enemy_hurt.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "enemy_die",
+      "file": "character_enemy_die.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "jump",
+      "file": "character_jump.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "land",
+      "file": "character_land.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "breathe",
+      "file": "character_breathe.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "shout",
+      "file": "character_shout.wav",
+      "method": "ffmpeg_lavfi"
+    },
+    {
+      "category": "character",
+      "name": "whisper",
+      "file": "character_whisper.wav",
+      "method": "ffmpeg_lavfi"
+    }
+  ],
+  "categories": {
+    "game": [
+      "coin",
+      "menu_select",
+      "menu_confirm",
+      "coin",
+      "menu_select",
+      "menu_confirm",
+      "coin",
+      "menu_select",
+      "menu_confirm",
+      "menu_back",
+      "menu_error",
+      "coin",
+      "menu_select",
+      "menu_confirm",
+      "coin",
+      "menu_select",
+      "menu_confirm",
+      "menu_back",
+      "menu_error",
+      "victory",
+      "game_over",
+      "countdown",
+      "level_up",
+      "click",
+      "achievement",
+      "success",
+      "fail",
+      "power_up",
+      "power_down",
+      "coin",
+      "menu_select",
+      "menu_confirm",
+      "menu_back",
+      "menu_error",
+      "victory",
+      "game_over",
+      "countdown",
+      "level_up",
+      "click",
+      "achievement",
+      "success",
+      "fail",
+      "power_up",
+      "power_down"
+    ],
+    "combat": [
+      "shield_block",
+      "shield_block",
+      "sword_slash",
+      "sword_hit",
+      "punch",
+      "kick",
+      "arrow_shoot",
+      "arrow_hit",
+      "fireball",
+      "ice_cast",
+      "lightning",
+      "explosion",
+      "shield_block",
+      "dodge",
+      "critical_hit",
+      "sword_slash",
+      "sword_hit",
+      "punch",
+      "kick",
+      "arrow_shoot",
+      "arrow_hit",
+      "fireball",
+      "ice_cast",
+      "lightning",
+      "explosion",
+      "shield_block",
+      "dodge",
+      "critical_hit"
+    ],
+    "arpg": [
+      "paladin_heal",
+      "druid_transform",
+      "viking_roar",
+      "boss_roar",
+      "item_pickup",
+      "chest_open",
+      "warrior_cleave",
+      "mage_fireball",
+      "ranger_shot",
+      "paladin_heal",
+      "paladin_holy",
+      "rogue_stab",
+      "rogue_poison",
+      "druid_transform",
+      "druid_nature",
+      "viking_charge",
+      "viking_roar",
+      "necromancer_summon",
+      "necromancer_curse",
+      "assassin_backstab",
+      "boss_roar",
+      "boss_death",
+      "item_pickup",
+      "chest_open",
+      "door_open",
+      "door_close",
+      "warrior_cleave",
+      "mage_fireball",
+      "ranger_shot",
+      "paladin_heal",
+      "paladin_holy",
+      "rogue_stab",
+      "rogue_poison",
+      "druid_transform",
+      "druid_nature",
+      "viking_charge",
+      "viking_roar",
+      "necromancer_summon",
+      "necromancer_curse",
+      "assassin_backstab",
+      "boss_roar",
+      "boss_death",
+      "item_pickup",
+      "chest_open",
+      "door_open",
+      "door_close"
+    ],
+    "ui": [
+      "notification",
+      "popup_open",
+      "popup_close",
+      "tab_switch",
+      "toggle_on",
+      "toggle_off",
+      "slider_tick",
+      "keyboard_tick",
+      "success_chime",
+      "warning",
+      "error_beep",
+      "notification",
+      "popup_open",
+      "popup_close",
+      "tab_switch",
+      "toggle_on",
+      "toggle_off",
+      "slider_tick",
+      "keyboard_tick",
+      "success_chime",
+      "warning",
+      "error_beep"
+    ],
+    "ambient": [
+      "cave_drip",
+      "wind",
+      "rain",
+      "thunder",
+      "footstep_grass",
+      "footstep_stone",
+      "footstep_wood",
+      "fire_crackle",
+      "water_splash",
+      "cave_drip",
+      "wind_howl",
+      "wind",
+      "rain",
+      "thunder",
+      "footstep_grass",
+      "footstep_stone",
+      "footstep_wood",
+      "fire_crackle",
+      "water_splash",
+      "cave_drip",
+      "wind_howl"
+    ],
+    "character": [
+      "hero_hurt",
+      "hero_die",
+      "enemy_hurt",
+      "jump",
+      "breathe",
+      "hero_hurt",
+      "hero_die",
+      "enemy_hurt",
+      "enemy_die",
+      "jump",
+      "land",
+      "breathe",
+      "shout",
+      "whisper",
+      "hero_hurt",
+      "hero_die",
+      "enemy_hurt",
+      "enemy_die",
+      "jump",
+      "land",
+      "breathe",
+      "shout",
+      "whisper"
+    ]
+  }
+}
